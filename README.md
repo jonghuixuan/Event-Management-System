@@ -1,18 +1,51 @@
+# Event Management System
+
+A Java-based Event Management System designed to help organize, manage, and track events efficiently.
+
+## Preview
+View the project preview and documentation here: [EventManagementSystem_preview.pdf](EventManagementSystem_preview.pdf)
+
+## Features
+- Create, view, update, and manage events
+- Organize event schedules and participant details
+- Clean Java object-oriented structure inside `src/`
+*(Feel free to update this list with your specific features!)*
+
+## Tech Stack
+- **Language:** Java (100%)
+- **IDE:** Visual Studio Code (Extension Pack for Java)
+
+## Project Structure
+```text
+Event-Management-System/
+├── src/                               # Java source files
+├── EventManagementSystem_preview.pdf  # Project preview / documentation
+└── README.md                          # Project overview and setup guide
+```
+
 ## Getting Started
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+### Prerequisites
+- **Java Development Kit (JDK)** 8 or higher
+- An IDE such as **Visual Studio Code** (with the Extension Pack for Java) or **IntelliJ IDEA**
 
-## Folder Structure
+### Installation & Running
 
-The workspace contains two folders by default, where:
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/jonghuixuan/Event-Management-System.git](https://github.com/jonghuixuan/Event-Management-System.git)
+   cd Event-Management-System
+   ```
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+2. **Compile the Java source files:**
+   ```bash
+   javac -d bin src/*.java
+   ```
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+3. **Run the application:**
+   ```bash
+   java -cp bin Main
+   ```
+   *(Replace `Main` with the exact name of the class containing your `public static void main` method if it is named differently.)*
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Alternatively, open the folder directly in **VS Code**, open your main `.java` file inside `src/`, and click **Run**.
