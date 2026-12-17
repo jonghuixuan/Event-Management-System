@@ -1,0 +1,4 @@
+1001|john_organizer|pass123|ORGANIZER|90001|john@example.com|0123456789|Male|Tech Corp
+1002|jane_attendee|pass456|ATTENDEE|10001|jane@example.com|0112345678|Female
+1003|bob_speaker|pass789|SPEAKER|50001|bob@example.com|0198765432|Male||
+1004|nat_attendee|666666|ATTENDEE|10009|nat@example.com|0112345078|Female
